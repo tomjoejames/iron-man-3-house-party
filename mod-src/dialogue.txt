@@ -1,0 +1,122 @@
+# What Tony (T) and JARVIS (J) say, by occasion. One line here is one conversation; " / " goes on to the next speaker.
+# The caption is the text itself; {say: ...} is how it is spoken when that differs. make_voice.py cuts the recordings by this list.
+# No conversation with Tony in it is heard twice while the app runs, and those heard longest ago come first the next time (Voices.java).
+# A name with _number belongs to one armor (column 1 of armors.txt) and goes before the common ones.
+start	J: All systems are online, sir. / T: Good. Let's go to work.
+start	T: Yeah, I can fly.
+start	T: Wake up, Jarvis. Daddy's home. / J: Welcome back, sir.
+start	J: Shall I notify the insurance company, sir? / T: They stopped picking up.
+start	J: The skies are clear, sir. / T: Give it a minute.
+arrive	J: Suit exchange complete, sir.
+arrive	J: All systems online, sir.
+arrive	J: The suit is yours, sir.
+arrive	T: Fits like a glove.
+arrive	T: Now that is an upgrade.
+arrive	J: An excellent choice, sir. / T: They're all excellent choices.
+arrive	T: New suit smell. Never gets old.
+arrive_5	T: I'll be damned. The prodigal son returns.
+arrive_3	T: Rhodey is going to want this back.
+arrive_7	T: Bigger guns. I approve.
+arrive_11	T: Red, white and blue. Nobody tell Rhodey.
+arrive_0	T: The classic. Still looks good on me.
+arrive_12	T: The silver one. Simpler times.
+arrive_15	T: Built for the deep sea. Close enough.
+arrive_17	T: Igor, buddy. Time to do some heavy lifting.
+arrive_13	T: Heartbreaker. That chest piece never misses.
+arrive_9	T: Red Snapper. Mind the claws.
+low	J: Power at thirty percent, sir.
+low	J: The armor cannot take much more, sir. / T: Neither can I.
+low	J: Might I suggest dodging, sir? / T: I am dodging!
+low	T: That's going to leave a mark.
+low	J: Armor integrity is falling, sir.
+critical	J: I actually think I need to sleep now, sir.
+critical	J: Critical damage, sir. / T: Yeah, I noticed.
+boss	J: Sir, we have company. / T: Big company.
+boss	J: A very large heat signature ahead, sir. / T: Good. I was getting bored.
+boss	T: Jarvis, find me a weak spot. / J: Scanning, sir.
+boss	T: We create our own demons.
+boss	J: This one is considerably larger, sir. / T: Then he's hard to miss.
+half	J: He is weakening, sir.
+half	J: Half way there, sir. / T: Told you. Hard to miss.
+half	T: What's wrong? Performance issues?
+win	T: I am Iron Man.
+win	J: Target destroyed, sir. / T: And that's how it's done.
+win	J: As always, sir, a great pleasure watching you work.
+win	T: Genius, billionaire, playboy, philanthropist.
+win	J: The threat has been neutralized, sir. / T: Put it on the highlight reel.
+fast	T: Sometimes you gotta run before you can walk.
+fast	J: That is above the recommended speed, sir. / T: Recommended by who?
+fast	T: Hold on to something, Jarvis.
+wave	J: Another wave is inbound, sir.
+wave	J: Multiple hostiles approaching. / T: Line them up.
+wave	J: They appear to be getting stronger, sir. / T: So am I.
+wave	T: Come on. Is that all you've got?
+wave	J: The next wave will be larger, sir. / T: Of course it will.
+clear	T: Next!
+clear	J: Area clear, sir. For the moment.
+clear	T: Somebody is going to have to clean that up.
+clear	J: Wave defeated, sir.
+party	T: Jarvis, is it that time? / J: The House Party Protocol, sir? / T: Correct.
+party	T: House Party Protocol. Everybody in. / J: Right away, sir.
+party	J: The House Party Protocol is active, sir. / T: It's Christmas. Take them to church.
+lost	T: I liked that one.
+lost	T: Send the next one.
+lost	T: That was an expensive one.
+swap	T: That's my ride.
+swap	J: Transfer complete, sir.
+swap	T: Nice catch.
+swap	T: Tag. You're it.
+home	J: The armors are returning home, sir. / T: Tell them thanks.
+home	J: All armors standing down, sir.
+start	T: Let's see what this thing can do.
+start	J: Shall we, sir? / T: After you.
+low	T: Okay. Ow.
+boss	T: Oh good, a big one.
+boss	J: He seems upset, sir. / T: I have that effect on people.
+half	T: You look tired. Want to sit down?
+win	T: Somebody call him a cab.
+win	J: I have saved the footage, sir. / T: Send it to Rhodey.
+wave	T: Form an orderly line, please.
+wave	J: I count rather a lot of them, sir. / T: Good. I hate waiting.
+clear	T: Anybody else?
+clear	J: Not a scratch, sir. Well, one scratch. / T: Buff it out.
+party	J: All armors are prepped and ready, sir. / T: Then let's get this party started.
+party	T: What are you waiting for? It's Christmas! / J: Releasing all armors, sir.
+party	T: Jarvis, wake the kids. / J: They are already up, sir.
+lost	T: Send me the bill.
+lost	T: He had one job.
+lost	T: I just painted that one.
+lost	T: Okay. Now I'm angry.
+lost	T: Somebody pick up the pieces.
+hurt	J: One armor is trailing smoke, sir.
+hurt	J: An armor is badly damaged, sir. / T: Tell it to walk it off.
+hurt	T: That one's smoking. / J: It insists on staying, sir.
+hurt	J: One of the armors is losing power, sir.
+strike	J: Synchronising all armors. Firing now.
+strike	J: All repulsors on one target, sir. / T: Light him up.
+strike	T: Everybody, same target! / J: Firing together, sir.
+strike	J: Combined strike ready, sir. / T: Do it.
+strike	J: All armors, concentrate your fire.
+cover	J: Two armors are shielding you, sir.
+cover	J: Stay behind them, sir. / T: I don't do behind.
+cover	T: Somebody cover me! / J: Already on it, sir.
+cover	J: Taking the hits for you, sir.
+chat	J: They are fighting rather well, sir. / T: They had a good teacher.
+chat	J: One of the armors is showing off, sir. / T: I wonder who it learned that from.
+chat	T: Are they racing each other? / J: I have asked them to stop, sir.
+chat	T: Who's winning? / J: They are not keeping score, sir. I am.
+chat	J: Both flanks are covered, sir.
+chat	T: Is it just me, or are they better than me? / J: I would rather not say, sir.
+alone	J: That was the last armor, sir. / T: Then it's just you and me.
+alone	T: Is that everybody? / J: I am afraid so, sir.
+ready	J: The armors are ready again, sir.
+ready	J: The House Party Protocol is available, sir.
+swap	T: Mind if I cut in?
+swap	T: Musical chairs.
+fireworks	J: The Clean Slate Protocol, sir? / T: Screw it. It's Christmas.
+fireworks	T: Clean slate, Jarvis. / J: Very good, sir. Fireworks.
+fireworks	J: The party is over, sir. / T: Best one all year.
+space	J: Leaving the atmosphere, sir. Mark Thirty-Nine is on its way.
+back	J: Back in the atmosphere, sir. Your previous suit is on its way.
+map_1	T: Nothing's been the same since New York.
+map_3	T: Me and deserts. We have a history.

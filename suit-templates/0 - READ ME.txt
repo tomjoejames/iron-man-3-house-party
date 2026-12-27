@@ -1,0 +1,26 @@
+MAKE YOUR OWN IRON MAN SUIT
+
+Each picture in this folder is the paint job of one suit, laid out flat. Change the picture and the suit changes.
+
+1. FIND THE RIGHT SPOT
+   In the game's main menu: EXTRAS > MY SUITS > choose a suit > "Show the squares". Tap APPLY, then look at the suit
+   in the game.
+   Every part now shows a square name, such as C5. Find the same square in "0 - Square names.png".
+
+2. PAINT
+   Recolour: open the suit's picture in any editor (Photoshop, Photopea, Procreate, ibisPaint) and paint over it.
+   Decal only: use "0 - Empty see-through sheet for decals.png", put your logo in the right square and leave the
+   rest empty. The game lays it over the original paint.
+   Save as PNG. Keep it square and 1024 x 1024.
+
+3. PUT IT IN THE GAME
+   Copy the PNG to the phone. EXTRAS > MY SUITS > choose the suit > "Use my picture". Tap APPLY.
+   "Original look" undoes it.
+
+GOOD TO KNOW
+- On many suits the left and right side share the same paint, so words come out mirrored on one side.
+  Logos that look the same both ways work best.
+- Glowing parts (eyes, chest light, hands) keep their glow, but take your colour.
+- War Machine and Iron Patriot also have a "markings" picture: the numbers and badges on their armour.
+- You can repaint any of the 32 suits. A new body shape would need a 3D model, which this can't add.
+- You can also save these pictures on the phone: EXTRAS > MY SUITS > choose a suit > "Save the artwork".

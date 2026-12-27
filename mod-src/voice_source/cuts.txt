@@ -1,0 +1,162 @@
+# recording, name, from, to (seconds), words
+tony2	start0b	0.000	1.621	Good. Let's go to work.
+tony2	start1a	1.621	3.207	Yeah, I can fly.
+tony2	start2a	3.207	5.506	Wake up, Jarvis. Daddy's home.
+tony2	start3b	5.506	6.891	They stopped picking up.
+tony2	start4b	6.891	7.829	Give it a minute.
+tony2	arrive3a	7.829	9.406	Fits like a glove.
+tony2	arrive4a	9.406	11.339	Now that is an upgrade.
+tony2	arrive5b	11.339	13.353	They're all excellent choices.
+tony2	arrive6a	13.353	16.045	New suit smell. Never gets old.
+tony2	arrive_5_0a	16.045	19.292	I'll be damned. The prodigal son returns.
+tony2	arrive_3_0a	19.292	21.291	Rhodey is going to want this back.
+tony2	arrive_7_0a	21.291	23.406	Bigger guns. I approve.
+tony2	arrive_11_0a	23.406	26.291	Red, white and blue. Nobody tell Rhodey.
+tony2	arrive_0_0a	26.291	28.935	The classic. Still looks good on me.
+tony2	arrive_12_0a	28.935	31.494	The silver one. Simpler times.
+tony2	arrive_15_0a	31.494	34.135	Built for the deep sea. Close enough.
+tony2	arrive_17_0a	34.135	37.097	Igor, buddy. Time to do some heavy lifting.
+tony2	arrive_13_0a	37.097	40.343	Heartbreaker. That chest piece never misses.
+tony2	arrive_9_0a	40.343	42.877	Red Snapper. Mind the claws.
+tony2	low1b	42.877	44.140	Neither can I.
+tony2	low2b	44.140	45.738	I am dodging!
+tony2	low3a	45.738	47.274	That's going to leave a mark.
+tony2	critical1b	47.274	48.864	Yeah, I noticed.
+tony2	boss0b	48.864	49.832	Big company.
+tony2	boss1b	49.832	51.582	Good. I was getting bored.
+tony2	boss2a	51.582	53.544	Jarvis, find me a weak spot.
+tony2	boss3a	53.544	55.543	We create our own demons.
+tony2	boss4b	55.543	57.120	Then he's hard to miss.
+tony3	half1b	0.000	1.715	Told you. Hard to miss.
+tony3	half2a	1.715	3.667	What's wrong? Performance issues?
+tony3	win0a	3.667	5.641	I am Iron Man.
+tony3	win1b	5.641	6.887	And that's how it's done.
+tony3	win3a	6.887	10.119	Genius, billionaire, playboy, philanthropist.
+tony3	win4b	10.119	11.648	Put it on the highlight reel.
+tony3	fast0a	11.648	14.034	Sometimes you gotta run before you can walk.
+tony3	fast1b	14.034	15.372	Recommended by who?
+tony3	fast2a	15.372	17.109	Hold on to something, Jarvis.
+tony3	wave1b	17.109	17.912	Line them up.
+tony3	wave2b	17.912	18.954	So am I.
+tony3	wave3a	18.954	20.953	Come on. Is that all you've got?
+tony3	wave4b	20.953	22.208	Of course it will.
+tony3	clear0a	22.208	22.875	Next!
+tony3	clear2a	22.875	25.131	Somebody is going to have to clean that up.
+tony3	party0a	25.131	26.919	Jarvis, is it that time?
+tony3	party0c	26.919	27.748	Correct.
+tony3	party1a	27.748	29.972	House Party Protocol. Everybody in.
+tony3	party2b	29.972	32.268	It's Christmas. Take them to church.
+tony3	lost1a	32.268	33.471	I liked that one.
+tony3	lost2b	33.471	34.524	Send the next one.
+tony3	lost3a	34.524	36.240	That was an expensive one.
+tony3	swap0a	36.240	37.308	That's my ride.
+tony3	swap2a	37.308	38.309	Nice catch.
+tony3	swap3a	38.309	39.559	Tag. You're it.
+tony3	home0b	39.559	40.739	Tell them thanks.
+tony3	map_1_0a	40.739	42.897	Nothing's been the same since New York.
+tony3	map_3_0a	42.897	45.200	Me and deserts. We have a history.
+jarvis2	start0a	0.000	2.053	All systems are online, sir.
+jarvis2	start2b	2.053	3.380	Welcome back, sir.
+jarvis2	start3a	3.380	5.880	Shall I notify the insurance company, sir?
+jarvis2	start4a	5.880	7.697	The skies are clear, sir.
+jarvis2	arrive5a	7.697	9.455	An excellent choice, sir.
+jarvis2	low0a	9.455	11.462	Power at thirty percent, sir.
+jarvis2	low1a	11.462	13.901	The armor cannot take much more, sir.
+jarvis2	low2a	13.901	15.959	Might I suggest dodging, sir?
+jarvis2	low4a	15.959	18.362	Armor integrity is falling, sir.
+jarvis2	critical0a	18.362	20.909	I actually think I need to sleep now, sir.
+jarvis2	critical1a	20.909	22.654	Critical damage, sir.
+jarvis2	boss0a	22.654	24.249	Sir, we have company.
+jarvis2	boss1a	24.249	26.964	A very large heat signature ahead, sir.
+jarvis2	boss2b	26.964	28.185	Scanning, sir.
+jarvis2	boss4a	28.185	30.744	This one is considerably larger, sir.
+jarvis2	half0a	30.744	32.282	He is weakening, sir.
+jarvis2	half1a	32.282	33.719	Half way there, sir.
+jarvis2	win1a	33.719	35.444	Target destroyed, sir.
+jarvis2	win2a	35.444	38.918	As always, sir, a great pleasure watching you work.
+jarvis2	win4a	38.918	41.049	The threat has been neutralized, sir.
+jarvis2	fast1a	41.049	43.557	That is above the recommended speed, sir.
+jarvis2	wave0a	43.557	45.530	Another wave is inbound, sir.
+jarvis2	wave1a	45.530	47.585	Multiple hostiles approaching.
+jarvis2	wave2a	47.585	49.750	They appear to be getting stronger, sir.
+jarvis2	wave4a	49.750	51.843	The next wave will be larger, sir.
+jarvis2	clear1a	51.843	54.336	Area clear, sir. For the moment.
+jarvis2	clear3a	54.336	55.388	Wave defeated, sir.
+jarvis2	party0b	55.388	57.869	The House Party Protocol, sir?
+jarvis2	party1b	57.869	59.015	Right away, sir.
+jarvis2	party2a	59.015	61.509	The House Party Protocol is active, sir.
+jarvis2	home0a	69.378	71.444	The armors are returning home, sir.
+jarvis2	home1a	71.444	73.520	All armors standing down, sir.
+tony4	xstart_5a	0.000	1.583	Let's see what this thing can do.
+tony4	xstart_6b	1.583	2.448	After you.
+tony4	xlow_5a	2.448	4.418	Okay. Ow.
+tony4	xboss_5a	4.418	6.291	Oh good, a big one.
+tony4	xboss_6b	6.291	8.230	I have that effect on people.
+tony4	xhalf_3a	8.230	10.358	You look tired. Want to sit down?
+tony4	xwin_5a	10.358	11.885	Somebody call him a cab.
+tony4	xwin_6b	11.885	12.991	Send it to Rhodey.
+tony4	xwave_5a	12.991	15.065	Form an orderly line, please.
+tony4	xwave_6b	15.065	16.897	Good. I hate waiting.
+tony4	xclear_4a	16.897	17.925	Anybody else?
+tony4	xclear_5b	17.925	18.913	Buff it out.
+tony4	xparty_3b	18.913	20.771	Then let's get this party started.
+tony4	xparty_4a	20.771	23.181	What are you waiting for? It's Christmas!
+tony4	xparty_5a	23.181	24.818	Jarvis, wake the kids.
+tony4	xlost_3a	24.818	25.982	Send me the bill.
+tony4	xlost_4a	25.982	27.660	He had one job.
+tony4	xlost_5a	27.660	29.315	I just painted that one.
+tony4	xlost_6a	29.315	31.510	Okay. Now I'm angry.
+tony4	xlost_7a	31.510	33.217	Somebody pick up the pieces.
+tony4	xhurt_1b	33.217	34.651	Tell it to walk it off.
+tony4	xhurt_2a	34.651	36.040	That one's smoking.
+tony4	xstrike_1b	36.040	36.942	Light him up.
+tony4	xstrike_2a	36.942	38.572	Everybody, same target!
+tony4	xstrike_3b	38.572	39.395	Do it.
+tony4	xcover_1b	39.395	40.847	I don't do behind.
+tony4	xcover_2a	40.847	42.240	Somebody cover me!
+tony4	xchat_0b	42.240	43.725	They had a good teacher.
+tony4	xchat_1b	43.725	45.594	I wonder who it learned that from.
+tony4	xchat_2a	45.594	47.023	Are they racing each other?
+tony4	xchat_3a	47.023	47.984	Who's winning?
+tony4	xchat_5a	47.984	50.516	Is it just me, or are they better than me?
+tony4	xalone_0b	50.516	52.117	Then it's just you and me.
+tony4	xalone_1a	52.117	53.122	Is that everybody?
+tony4	xswap_4a	53.122	54.278	Mind if I cut in?
+tony4	xswap_5a	54.278	55.454	Musical chairs.
+tony4	xfireworks_0b	55.454	57.452	Screw it. It's Christmas.
+tony4	xfireworks_1a	57.452	58.999	Clean slate, Jarvis.
+tony4	xfireworks_2b	58.999	60.160	Best one all year.
+jarvis3	xstart_6a	0.000	1.337	Shall we, sir?
+jarvis3	xboss_6a	1.337	3.178	He seems upset, sir.
+jarvis3	xwin_6a	3.178	5.039	I have saved the footage, sir.
+jarvis3	xwave_6a	5.039	7.279	I count rather a lot of them, sir.
+jarvis3	xclear_5a	7.279	10.331	Not a scratch, sir. Well, one scratch.
+jarvis3	xparty_3a	10.331	12.636	All armors are prepped and ready, sir.
+jarvis3	xparty_4b	12.636	14.727	Releasing all armors, sir.
+jarvis3	xparty_5b	14.727	16.297	They are already up, sir.
+jarvis3	xhurt_0a	16.297	18.675	One armor is trailing smoke, sir.
+jarvis3	xhurt_1a	18.675	21.078	An armor is badly damaged, sir.
+jarvis3	xhurt_2b	21.078	23.291	It insists on staying, sir.
+jarvis3	xhurt_3a	23.291	25.761	One of the armors is losing power, sir.
+jarvis3	xstrike_0a	25.761	29.120	Synchronising all armors. Firing now.
+jarvis3	xstrike_1a	29.120	31.592	All repulsors on one target, sir.
+jarvis3	xstrike_2b	31.592	33.134	Firing together, sir.
+jarvis3	xstrike_3a	33.134	35.106	Combined strike ready, sir.
+jarvis3	xstrike_4a	35.106	37.523	All armors, concentrate your fire.
+jarvis3	xcover_0a	37.523	39.586	Two armors are shielding you, sir.
+jarvis3	xcover_1a	39.586	41.084	Stay behind them, sir.
+jarvis3	xcover_2b	41.084	42.455	Already on it, sir.
+jarvis3	xcover_3a	42.455	44.205	Taking the hits for you, sir.
+jarvis3	xchat_0a	44.205	46.220	They are fighting rather well, sir.
+jarvis3	xchat_1a	46.220	48.480	One of the armors is showing off, sir.
+jarvis3	xchat_2b	48.480	50.391	I have asked them to stop, sir.
+jarvis3	xchat_3b	50.391	53.290	They are not keeping score, sir. I am.
+jarvis3	xchat_4a	53.290	55.017	Both flanks are covered, sir.
+jarvis3	xchat_5b	55.017	56.875	I would rather not say, sir.
+jarvis3	xalone_0a	56.875	58.775	That was the last armor, sir.
+jarvis3	xalone_1b	58.775	60.459	I am afraid so, sir.
+jarvis3	xready_0a	60.459	62.531	The armors are ready again, sir.
+jarvis3	xready_1a	62.531	65.169	The House Party Protocol is available, sir.
+jarvis3	xfireworks_0a	65.169	67.152	The Clean Slate Protocol, sir?
+jarvis3	xfireworks_1b	67.152	69.499	Very good, sir. Fireworks.
+jarvis3	xfireworks_2a	69.499	71.120	The party is over, sir.

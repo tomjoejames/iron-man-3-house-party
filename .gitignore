@@ -1,0 +1,19 @@
+# Only what is listed here goes into the repository.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/What you can edit.md
+!/media/
+!/mod-src/
+!/suit-templates/
+
+# never: the signing key, game packages, songs
+*.keystore
+*.jks
+*.apk
+*.obb
+*.idsig
+/mod-src/music/
+.DS_Store
+__pycache__/

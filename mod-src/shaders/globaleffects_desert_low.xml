@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<attributes>
+    <group name="Bloom">
+        <float name="BrightnessOffset" range="[-2.0, 2.0]" value="-0.125000"/>
+        <float name="ContrastFactor" range="[-10.0, 10.0]" value="0.738281"/>
+        <int name="InitialSize" range="512=512;256=256;128=128;64=64;32=32;16=16" value="512"/>
+        <float name="Saturation" range="[0.0, 1.0]" value="0.285156"/>
+        <int name="TargetSize" range="256=256;128=128;64=64;32=32;16=16;8=8" value="128"/>
+    </group>
+    <group name="Compose">
+        <float name="BokehFalloff" range="[1.0, 128.0]" value="82.546875"/>
+        <string name="CameraDir" value="MTL_SETTER(getCameraDir)"/>
+        <int name="ComposeTech" range="0=Default;1=DOF;2=DOF2" value="0"/>
+        <int name="ComposeTech_Force" value="0"/>
+        <int name="DEBUG_BloomSwitch" range="[0,1]" value="1"/>
+        <int name="DEBUG_GodRaySwitch" range="[0,1]" value="1"/>
+        <float name="DEBUG_SceneFactor" range="[0, 1]" value="1.000000"/>
+        <int name="DEBUG_ShowDistorsionOnly" range="[0, 1]" value="0"/>
+        <color name="DarkCornerColor" value="000027e7"/>
+        <float name="DistortAmplitude" range="[0.0, 4.0]" value="1.000000"/>
+        <color name="GodRayColor" value="ff08d872"/>
+        <vector2d name="MotionBlurCenter" value="0.500000, 0.800000"/>
+        <float name="MotionBlurDecay" range="[0.0, 1.0]" value="0.120000"/>
+        <float name="MotionBlurRange" range="[0.0, 1.0]" value="0.500000"/>
+        <vector2d name="distortUVSpeedScale" value="0.300000, 4.000000"/>
+        <string name="dof_End" value="MTL_SETTER(DOF)"/>
+        <string name="dof_Factor" value="MTL_SETTER(DOF)"/>
+        <string name="dof_Far" value="MTL_SETTER(DOF)"/>
+        <string name="dof_Focus" value="MTL_SETTER(DOF)"/>
+        <string name="dof_Near" value="MTL_SETTER(DOF)"/>
+        <string name="dof_Range" value="MTL_SETTER(DOF)"/>
+        <string name="dof_Start" value="MTL_SETTER(DOF)"/>
+        <string name="textureBloom" value="MTL_SETTER(getBloomTexture)"/>
+        <float name="textureBloomFactor" range="[0.0, 2.0]" value="1.808594"/>
+        <string name="textureBokeh" value="TEX(a8441_fx_special_bokeh_01.tga,FILTER=LINEAR,WRAP=CLAMP)"/>
+        <string name="textureDistorsion" value="TEX(a8654_distort.pvx,FILTER=LINEAR)"/>
+        <string name="textureDistorsionMask" value="MTL_SETTER(getMaskTexture)"/>
+        <string name="textureDof" value="MTL_SETTER(getDofTexture)"/>
+        <string name="textureGodRay" value="RTA(godray)"/>
+        <float name="textureGodRayFactor" range="[0.0, 4.0]" value="1.26171875"/>
+        <string name="textureLUT" value="TEX(lut_malibu07.tga,FILTER=LINEAR,WRAP=CLAMP)"/>
+        <string name="textureScene" value="MTL_SETTER(getProcessedSceneTexture)"/>
+        <float name="textureSceneFactor" range="[0.0, 2.0]" value="1.000000"/>
+        <string name="textureScreenMask" value="TEX(a8247_screenmask.tga,FILTER=LINEAR,WRAP=CLAMP)"/>
+    </group>
+    <group name="Config">
+        <color name="CustomLightColor_Value" value="ff9143ff"/>
+        <float name="CustomLightIntensity_Value" range="[0, 10]" value="10.000000"/>
+        <float name="CustomLightPitch" range="[0, 360]" value="76.000000"/>
+        <float name="CustomLightYaw" range="[0, 360]" value="360.000000"/>
+        <float name="ShadowCamPitch" range="[0, 360]" value="19.000000"/>
+        <float name="ShadowCamYaw" range="[0, 360]" value="19.000000"/>
+        <int name="UseSpecShadowCam" value="1"/>
+    </group>
+    <group name="DoF">
+        <float name="boxFilterPixelOffset" range="[0.0, 10.0]" value="1.000000"/>
+        <float name="dof_End" range="[0.0, 10000.0]" value="0.000000"/>
+        <float name="dof_Factor" range="[0.0, 1.0]" value="1.000000"/>
+        <float name="dof_Focus" range="[0.0, 100.0]" value="0.000000"/>
+        <float name="dof_Range" range="[0.0, 100.0]" value="1.000000"/>
+        <float name="dof_Start" range="[0.0, 10000.0]" value="0.000000"/>
+    </group>
+    <group name="Global">
+        <int name="DEBUG_ShowDiffuseOnly" range="[0, 1]" value="0"/>
+        <int name="DEBUG_ShowLightmapOnly" range="[0, 1]" value="0"/>
+        <float name="FogEnd" range="[0.0, 10000]" value="600.000000"/>
+        <float name="FogStart" range="[0.0, 10000]" value="100.000000"/>
+        <vector4d name="IRON_CloudFogParams" value="0.000000, 2800.000000, 0.500000, 1.000000"/>
+        <vector4d name="IRON_BeamA" value="0.000000, 0.000000, 0.000000, 0.000000"/>
+        <vector4d name="IRON_BeamB" value="0.000000, 0.000000, 0.000000, 0.000000"/>
+        <vector4d name="IRON_BeamS" value="0.000000, 0.000000, 0.000000, 0.000000"/>
+        <vector4d name="IRON_BeamK" value="0.000000, 0.000000, 1.000000, 0.000000"/>
+        <vector4d name="IRON_Plane" value="0.000000, 0.000000, 0.000000, 0.000000"/>
+        <vector4d name="IRON_Scene" value="0.000000, 0.000000, 0.000000, 0.000000"/>
+        <color name="IRON_CloudLightAmbColor" value="ff000080"/>
+        <float name="IRON_SkySunDiscPow" range="[1.0, 512.0]" value="461.000000"/>
+        <string name="PreviousScene" value="RTA(previousscene)"/>
+        <color name="ShadowColor" value="ff1364a8"/>
+        <float name="SkyFogEnd" range="[0.0, 20000.0]" value="0.000000"/>
+        <float name="SkyFogStart" range="[0.0, 20000.0]" value="1684.000000"/>
+        <color name="SkyToneGain0" value="ff994eff"/>
+        <color name="SkyToneGain1" value="0014ff1f"/>
+        <color name="SkyToneOffset0" value="00000000"/>
+        <color name="SkyToneOffset1" value="002b6eb8"/>
+        <color name="SkyToneOffset1_FogA" value="002b6eb8"/>
+        <color name="SkyToneOffset1_FogB" value="00916eb8"/>
+        <float name="SoftParticleZFadeScale" range="[0.0, 1000.0]" value="1000.000000"/>
+        <float name="SpecularLevel" range="[0, 256]" value="32.000000"/>
+        <string name="StaticReflTexture" value="TEX(a8787_staticrefl.pvx,FILTER=LINEAR)"/>
+        <color name="ToneGain_Far" value="ff1b3f7a"/>
+        <color name="ToneGain_Near" value="ff0000ff"/>
+        <color name="ToneOffset_Far" value="001bbc6e"/>
+        <color name="ToneOffset_Near" value="00000000"/>
+        <color name="ToneGain_Far_FogA" value="ff1b3f7a"/>
+        <color name="ToneGain_Near_FogA" value="ff0000ff"/>
+        <color name="ToneOffset_Far_FogA" value="001bbc6e"/>
+        <color name="ToneOffset_Near_FogA" value="00000000"/>
+        <color name="ToneGain_Far_FogB" value="ff7e5ea9"/>
+        <color name="ToneGain_Near_FogB" value="ff0033ff"/>
+        <color name="ToneOffset_Far_FogB" value="00997e85"/>
+        <color name="ToneOffset_Near_FogB" value="00000000"/>
+        <float name="shadowEnd" range="[0, 100]" value="58.000000"/>
+        <float name="shadowStart" range="[0, 100]" value="42.000000"/>
+        <float name="GainFactor" range="[0, 1]" value="0.5"/>
+        <float name="Saturation" range="[0, 1]" value="1"/>
+		<float name="Saturation_A" range="[0, 1]" value="1"/>
+		<float name="Saturation_B" range="[0, 1]" value="1"/>
+    </group>
+    <group name="GodRay">
+        <float name="Blur1Strength" range="[0, 16]" value="5.390625"/>
+        <float name="Blur2Strength" range="[0, 16]" value="10.01953125"/>
+        <color name="LightColor" value="ff2b3fd0"/>
+        <float name="LightIntensity" range="[0, 8]" value="2.000000"/>
+        <int name="RtSize" value="512"/>
+        <float name="SkySphereRadius" range="[1000, 20000]" value="7000.000000"/>
+        <vector2d name="maskRange" value="0.600000, 1.100000"/>
+    </group>
+    <group name="Misc">
+        <color name="BulletLightColor" value="ff0cffff"/>
+        <float name="BulletLightIntensity" range="[0, 256]" value="8.000000"/>
+    </group>
+</attributes>

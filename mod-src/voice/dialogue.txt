@@ -1,0 +1,118 @@
+start	start0a	start0b
+start	start1a
+start	start2a	start2b
+start	start3a	start3b
+start	start4a	start4b
+arrive	done0
+arrive	done1
+arrive	done2
+arrive	arrive3a
+arrive	arrive4a
+arrive	arrive5a	arrive5b
+arrive	arrive6a
+arrive_5	arrive_5_0a
+arrive_3	arrive_3_0a
+arrive_7	arrive_7_0a
+arrive_11	arrive_11_0a
+arrive_0	arrive_0_0a
+arrive_12	arrive_12_0a
+arrive_15	arrive_15_0a
+arrive_17	arrive_17_0a
+arrive_13	arrive_13_0a
+arrive_9	arrive_9_0a
+low	low0a
+low	low1a	low1b
+low	low2a	low2b
+low	low3a
+low	low4a
+critical	critical0a
+critical	critical1a	critical1b
+boss	boss0a	boss0b
+boss	boss1a	boss1b
+boss	boss2a	boss2b
+boss	boss3a
+boss	boss4a	boss4b
+half	half0a
+half	half1a	half1b
+half	half2a
+win	win0a
+win	win1a	win1b
+win	win2a
+win	win3a
+win	win4a	win4b
+fast	fast0a
+fast	fast1a	fast1b
+fast	fast2a
+wave	wave0a
+wave	wave1a	wave1b
+wave	wave2a	wave2b
+wave	wave3a
+wave	wave4a	wave4b
+clear	clear0a
+clear	clear1a
+clear	clear2a
+clear	clear3a
+party	party0a	party0b	party0c
+party	party1a	party1b
+party	party2a	party2b
+lost	lost1a
+lost	lost2b
+lost	lost3a
+swap	swap0a
+swap	done3
+swap	swap2a
+swap	swap3a
+home	home0a	home0b
+home	home1a
+start	xstart_5a
+start	xstart_6a	xstart_6b
+low	xlow_5a
+boss	xboss_5a
+boss	xboss_6a	xboss_6b
+half	xhalf_3a
+win	xwin_5a
+win	xwin_6a	xwin_6b
+wave	xwave_5a
+wave	xwave_6a	xwave_6b
+clear	xclear_4a
+clear	xclear_5a	xclear_5b
+party	xparty_3a	xparty_3b
+party	xparty_4a	xparty_4b
+party	xparty_5a	xparty_5b
+lost	xlost_3a
+lost	xlost_4a
+lost	xlost_5a
+lost	xlost_6a
+lost	xlost_7a
+hurt	xhurt_0a
+hurt	xhurt_1a	xhurt_1b
+hurt	xhurt_2a	xhurt_2b
+hurt	xhurt_3a
+strike	xstrike_0a
+strike	xstrike_1a	xstrike_1b
+strike	xstrike_2a	xstrike_2b
+strike	xstrike_3a	xstrike_3b
+strike	xstrike_4a
+cover	xcover_0a
+cover	xcover_1a	xcover_1b
+cover	xcover_2a	xcover_2b
+cover	xcover_3a
+chat	xchat_0a	xchat_0b
+chat	xchat_1a	xchat_1b
+chat	xchat_2a	xchat_2b
+chat	xchat_3a	xchat_3b
+chat	xchat_4a
+chat	xchat_5a	xchat_5b
+alone	xalone_0a	xalone_0b
+alone	xalone_1a	xalone_1b
+ready	xready_0a
+ready	xready_1a
+swap	xswap_4a
+swap	xswap_5a
+fireworks	xfireworks_0a	xfireworks_0b
+fireworks	xfireworks_1a	xfireworks_1b
+fireworks	xfireworks_2a	xfireworks_2b
+space	space
+back	back
+map_1	map_1_0a
+map_3	map_3_0a

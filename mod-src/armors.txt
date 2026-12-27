@@ -1,0 +1,32 @@
+12	mark2_d	Mark 2	Mark 2
+0	mark3_d	Mark 3	Mark 3
+2	mark4_d	Mark 4	Mark 4
+6	mark5_d	Mark 5	Mark 5
+8	mark6_d	Mark 6	Mark 6
+4	mark7_d	Mark 7	Mark 7
+25	mark15_d	Mark 15 - Sneaky	Mark 15
+28	mark16_d	Mark 16 - Nightclub	Mark 16
+13	artillery_level_rl_suit_heartbreaker_d	Mark 17 - Heartbreaker	Mark 17
+29	mark18_d	Mark 18 - Casanova	Mark 18
+20	mark19_d	Mark 19 - Tiger	Mark 19
+21	mark20_d	Mark 20 - Python	Mark 20
+19	mark22_d	Mark 22 - Hot Rod	Mark 22
+27	mark24_d	Mark 24 - Tank	Mark 24
+1	heavy_construction_suit_thumper_d	Mark 25 - Striker	Mark 25
+30	mark27_d	Mark 27 - Disco	Mark 27
+31	mark28_d	Mark 28 - Jack	Mark 28
+22	mark33_d	Mark 29 - Fiddler	Mark 29
+26	mark31_d	Mark 31 - Piston	Mark 31
+18	mark32_d	Mark 32 - Romeo	Mark 32
+16	silvercenturion_ginsu_d	Mark 33 - Silver Centurion	Mark 33
+9	disaster_rescue_suit_red_snapper_d	Mark 35 - Red Snapper	Mark 35
+23	mark36_d	Mark 36 - Peacemaker	Mark 36
+15	deep_sea_suit_hrmmerhead_d	Mark 37 - Hammerhead	Mark 37
+17	hermy_lifting_suit_igor_d	Mark 38 - Igor	Mark 38
+10	sub_orbital_suit_gemini_d	Mark 39 - Starboost	Mark 39
+14	high_velocity_suit_shotgun_d	Mark 40 - Shotgun	Mark 40
+5	mark42_d	Mark 42	Mark 42
+11	iron_patriot_d	Iron Patriot	Iron Patriot
+24	mark43_d	S.D.C.A.	the S D C A suit
+3	war_machine_d	War Machine	War Machine
+7	ch_warmachine_d	War Machine Mk II	War Machine, Mark 2

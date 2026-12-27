@@ -1,0 +1,295 @@
+call12	T	Jarvis, call Mark 2.
+call0	T	Jarvis, call Mark 3.
+call2	T	Jarvis, call Mark 4.
+call6	T	Jarvis, call Mark 5.
+call8	T	Jarvis, call Mark 6.
+call4	T	Jarvis, call Mark 7.
+call25	T	Jarvis, call Sneaky.
+call28	T	Jarvis, call Nightclub.
+call13	T	Jarvis, call Heartbreaker.
+call29	T	Jarvis, call Casanova.
+call20	T	Jarvis, call Tiger.
+call21	T	Jarvis, call Python.
+call19	T	Jarvis, call Hot Rod.
+call27	T	Jarvis, call Tank.
+call1	T	Jarvis, call Striker.
+call30	T	Jarvis, call Disco.
+call31	T	Jarvis, call Jack.
+call22	T	Jarvis, call Fiddler.
+call26	T	Jarvis, call Piston.
+call18	T	Jarvis, call Romeo.
+call16	T	Jarvis, call Silver Centurion.
+call9	T	Jarvis, call Red Snapper.
+call23	T	Jarvis, call Peacemaker.
+call15	T	Jarvis, call Hammerhead.
+call17	T	Jarvis, call Igor.
+call10	T	Jarvis, call Starboost.
+call14	T	Jarvis, call Shotgun.
+call5	T	Jarvis, call Mark 42.
+call11	T	Jarvis, call Iron Patriot.
+call24	T	Jarvis, call the S.D.C.A. suit.
+call3	T	Jarvis, call War Machine.
+call7	T	Jarvis, call War Machine, Mark 2.
+in12	J	Mark 2 incoming, sir.
+in0	J	Deploying Mark 3, sir.
+in2	J	Mark 4 incoming, sir.
+in6	J	Deploying Mark 5, sir.
+in8	J	Mark 6 incoming, sir.
+in4	J	Deploying Mark 7, sir.
+in25	J	Mark 15 incoming, sir.
+in28	J	Deploying Mark 16, sir.
+in13	J	Mark 17 incoming, sir.
+in29	J	Deploying Mark 18, sir.
+in20	J	Mark 19 incoming, sir.
+in21	J	Deploying Mark 20, sir.
+in19	J	Mark 22 incoming, sir.
+in27	J	Deploying Mark 24, sir.
+in1	J	Mark 25 incoming, sir.
+in30	J	Deploying Mark 27, sir.
+in31	J	Mark 28 incoming, sir.
+in22	J	Deploying Mark 29, sir.
+in26	J	Mark 31 incoming, sir.
+in18	J	Deploying Mark 32, sir.
+in16	J	Mark 33 incoming, sir.
+in9	J	Mark 35 incoming, sir.
+in23	J	Deploying Mark 36, sir.
+in15	J	Mark 37 incoming, sir.
+in17	J	Deploying Mark 38, sir.
+in10	J	Mark 39 incoming, sir.
+in14	J	Deploying Mark 40, sir.
+in5	J	Mark 42 incoming, sir.
+in11	J	Iron Patriot incoming, sir.
+in24	J	Deploying the S.D.C.A. suit, sir.
+in3	J	War Machine incoming, sir.
+in7	J	Deploying War Machine, Mark 2, sir.
+done0	J	Suit exchange complete, sir.
+done1	J	All systems online, sir.
+done2	J	The suit is yours, sir.
+done3	J	Transfer complete, sir.
+space	J	Leaving the atmosphere, sir. Mark 39 is on its way.
+back	J	Back in the atmosphere, sir. Your previous suit is on its way.
+down12	J	Mark 2 is down, sir.
+send12	J	Sending Mark 2.
+down0	J	Mark 3 is down, sir.
+send0	J	Sending Mark 3.
+down2	J	Mark 4 is down, sir.
+send2	J	Sending Mark 4.
+down6	J	Mark 5 is down, sir.
+send6	J	Sending Mark 5.
+down8	J	Mark 6 is down, sir.
+send8	J	Sending Mark 6.
+down4	J	Mark 7 is down, sir.
+send4	J	Sending Mark 7.
+down25	J	Mark 15 is down, sir.
+send25	J	Sending Mark 15.
+down28	J	Mark 16 is down, sir.
+send28	J	Sending Mark 16.
+down13	J	Mark 17 is down, sir.
+send13	J	Sending Mark 17.
+down29	J	Mark 18 is down, sir.
+send29	J	Sending Mark 18.
+down20	J	Mark 19 is down, sir.
+send20	J	Sending Mark 19.
+down21	J	Mark 20 is down, sir.
+send21	J	Sending Mark 20.
+down19	J	Mark 22 is down, sir.
+send19	J	Sending Mark 22.
+down27	J	Mark 24 is down, sir.
+send27	J	Sending Mark 24.
+down1	J	Mark 25 is down, sir.
+send1	J	Sending Mark 25.
+down30	J	Mark 27 is down, sir.
+send30	J	Sending Mark 27.
+down31	J	Mark 28 is down, sir.
+send31	J	Sending Mark 28.
+down22	J	Mark 29 is down, sir.
+send22	J	Sending Mark 29.
+down26	J	Mark 31 is down, sir.
+send26	J	Sending Mark 31.
+down18	J	Mark 32 is down, sir.
+send18	J	Sending Mark 32.
+down16	J	Mark 33 is down, sir.
+send16	J	Sending Mark 33.
+down9	J	Mark 35 is down, sir.
+send9	J	Sending Mark 35.
+down23	J	Mark 36 is down, sir.
+send23	J	Sending Mark 36.
+down15	J	Mark 37 is down, sir.
+send15	J	Sending Mark 37.
+down17	J	Mark 38 is down, sir.
+send17	J	Sending Mark 38.
+down10	J	Mark 39 is down, sir.
+send10	J	Sending Mark 39.
+down14	J	Mark 40 is down, sir.
+send14	J	Sending Mark 40.
+down5	J	Mark 42 is down, sir.
+send5	J	Sending Mark 42.
+down11	J	Iron Patriot is down, sir.
+send11	J	Sending Iron Patriot.
+down24	J	The S D C A suit is down, sir.
+send24	J	Sending the S D C A suit.
+down3	J	War Machine is down, sir.
+send3	J	Sending War Machine.
+down7	J	War Machine, Mark 2 is down, sir.
+send7	J	Sending War Machine, Mark 2.
+start0b	T	Good. Let's go to work.
+start1a	T	Yeah, I can fly.
+start2a	T	Wake up, Jarvis. Daddy's home.
+start3b	T	They stopped picking up.
+start4b	T	Give it a minute.
+arrive3a	T	Fits like a glove.
+arrive4a	T	Now that is an upgrade.
+arrive5b	T	They're all excellent choices.
+arrive6a	T	New suit smell. Never gets old.
+arrive_5_0a	T	I'll be damned. The prodigal son returns.
+arrive_3_0a	T	Rhodey is going to want this back.
+arrive_7_0a	T	Bigger guns. I approve.
+arrive_11_0a	T	Red, white and blue. Nobody tell Rhodey.
+arrive_0_0a	T	The classic. Still looks good on me.
+arrive_12_0a	T	The silver one. Simpler times.
+arrive_15_0a	T	Built for the deep sea. Close enough.
+arrive_17_0a	T	Igor, buddy. Time to do some heavy lifting.
+arrive_13_0a	T	Heartbreaker. That chest piece never misses.
+arrive_9_0a	T	Red Snapper. Mind the claws.
+low1b	T	Neither can I.
+low2b	T	I am dodging!
+low3a	T	That's going to leave a mark.
+critical1b	T	Yeah, I noticed.
+boss0b	T	Big company.
+boss1b	T	Good. I was getting bored.
+boss2a	T	Jarvis, find me a weak spot.
+boss3a	T	We create our own demons.
+boss4b	T	Then he's hard to miss.
+half1b	T	Told you. Hard to miss.
+half2a	T	What's wrong? Performance issues?
+win0a	T	I am Iron Man.
+win1b	T	And that's how it's done.
+win3a	T	Genius, billionaire, playboy, philanthropist.
+win4b	T	Put it on the highlight reel.
+fast0a	T	Sometimes you gotta run before you can walk.
+fast1b	T	Recommended by who?
+fast2a	T	Hold on to something, Jarvis.
+wave1b	T	Line them up.
+wave2b	T	So am I.
+wave3a	T	Come on. Is that all you've got?
+wave4b	T	Of course it will.
+clear0a	T	Next!
+clear2a	T	Somebody is going to have to clean that up.
+party0a	T	Jarvis, is it that time?
+party0c	T	Correct.
+party1a	T	House Party Protocol. Everybody in.
+party2b	T	It's Christmas. Take them to church.
+lost1a	T	I liked that one.
+lost2b	T	Send the next one.
+lost3a	T	That was an expensive one.
+swap0a	T	That's my ride.
+swap2a	T	Nice catch.
+swap3a	T	Tag. You're it.
+home0b	T	Tell them thanks.
+map_1_0a	T	Nothing's been the same since New York.
+map_3_0a	T	Me and deserts. We have a history.
+start0a	J	All systems are online, sir.
+start2b	J	Welcome back, sir.
+start3a	J	Shall I notify the insurance company, sir?
+start4a	J	The skies are clear, sir.
+arrive5a	J	An excellent choice, sir.
+low0a	J	Power at thirty percent, sir.
+low1a	J	The armor cannot take much more, sir.
+low2a	J	Might I suggest dodging, sir?
+low4a	J	Armor integrity is falling, sir.
+critical0a	J	I actually think I need to sleep now, sir.
+critical1a	J	Critical damage, sir.
+boss0a	J	Sir, we have company.
+boss1a	J	A very large heat signature ahead, sir.
+boss2b	J	Scanning, sir.
+boss4a	J	This one is considerably larger, sir.
+half0a	J	He is weakening, sir.
+half1a	J	Half way there, sir.
+win1a	J	Target destroyed, sir.
+win2a	J	As always, sir, a great pleasure watching you work.
+win4a	J	The threat has been neutralized, sir.
+fast1a	J	That is above the recommended speed, sir.
+wave0a	J	Another wave is inbound, sir.
+wave1a	J	Multiple hostiles approaching.
+wave2a	J	They appear to be getting stronger, sir.
+wave4a	J	The next wave will be larger, sir.
+clear1a	J	Area clear, sir. For the moment.
+clear3a	J	Wave defeated, sir.
+party0b	J	The House Party Protocol, sir?
+party1b	J	Right away, sir.
+party2a	J	The House Party Protocol is active, sir.
+home0a	J	The armors are returning home, sir.
+home1a	J	All armors standing down, sir.
+xstart_5a	T	Let's see what this thing can do.
+xstart_6b	T	After you.
+xlow_5a	T	Okay. Ow.
+xboss_5a	T	Oh good, a big one.
+xboss_6b	T	I have that effect on people.
+xhalf_3a	T	You look tired. Want to sit down?
+xwin_5a	T	Somebody call him a cab.
+xwin_6b	T	Send it to Rhodey.
+xwave_5a	T	Form an orderly line, please.
+xwave_6b	T	Good. I hate waiting.
+xclear_4a	T	Anybody else?
+xclear_5b	T	Buff it out.
+xparty_3b	T	Then let's get this party started.
+xparty_4a	T	What are you waiting for? It's Christmas!
+xparty_5a	T	Jarvis, wake the kids.
+xlost_3a	T	Send me the bill.
+xlost_4a	T	He had one job.
+xlost_5a	T	I just painted that one.
+xlost_6a	T	Okay. Now I'm angry.
+xlost_7a	T	Somebody pick up the pieces.
+xhurt_1b	T	Tell it to walk it off.
+xhurt_2a	T	That one's smoking.
+xstrike_1b	T	Light him up.
+xstrike_2a	T	Everybody, same target!
+xstrike_3b	T	Do it.
+xcover_1b	T	I don't do behind.
+xcover_2a	T	Somebody cover me!
+xchat_0b	T	They had a good teacher.
+xchat_1b	T	I wonder who it learned that from.
+xchat_2a	T	Are they racing each other?
+xchat_3a	T	Who's winning?
+xchat_5a	T	Is it just me, or are they better than me?
+xalone_0b	T	Then it's just you and me.
+xalone_1a	T	Is that everybody?
+xswap_4a	T	Mind if I cut in?
+xswap_5a	T	Musical chairs.
+xfireworks_0b	T	Screw it. It's Christmas.
+xfireworks_1a	T	Clean slate, Jarvis.
+xfireworks_2b	T	Best one all year.
+xstart_6a	J	Shall we, sir?
+xboss_6a	J	He seems upset, sir.
+xwin_6a	J	I have saved the footage, sir.
+xwave_6a	J	I count rather a lot of them, sir.
+xclear_5a	J	Not a scratch, sir. Well, one scratch.
+xparty_3a	J	All armors are prepped and ready, sir.
+xparty_4b	J	Releasing all armors, sir.
+xparty_5b	J	They are already up, sir.
+xhurt_0a	J	One armor is trailing smoke, sir.
+xhurt_1a	J	An armor is badly damaged, sir.
+xhurt_2b	J	It insists on staying, sir.
+xhurt_3a	J	One of the armors is losing power, sir.
+xstrike_0a	J	Synchronising all armors. Firing now.
+xstrike_1a	J	All repulsors on one target, sir.
+xstrike_2b	J	Firing together, sir.
+xstrike_3a	J	Combined strike ready, sir.
+xstrike_4a	J	All armors, concentrate your fire.
+xcover_0a	J	Two armors are shielding you, sir.
+xcover_1a	J	Stay behind them, sir.
+xcover_2b	J	Already on it, sir.
+xcover_3a	J	Taking the hits for you, sir.
+xchat_0a	J	They are fighting rather well, sir.
+xchat_1a	J	One of the armors is showing off, sir.
+xchat_2b	J	I have asked them to stop, sir.
+xchat_3b	J	They are not keeping score, sir. I am.
+xchat_4a	J	Both flanks are covered, sir.
+xchat_5b	J	I would rather not say, sir.
+xalone_0a	J	That was the last armor, sir.
+xalone_1b	J	I am afraid so, sir.
+xready_0a	J	The armors are ready again, sir.
+xready_1a	J	The House Party Protocol is available, sir.
+xfireworks_0a	J	The Clean Slate Protocol, sir?
+xfireworks_1b	J	Very good, sir. Fireworks.
+xfireworks_2a	J	The party is over, sir.

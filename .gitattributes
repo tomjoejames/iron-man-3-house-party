@@ -1,0 +1,6 @@
+# store every file exactly as it is
+* -text
+*.mp3 binary
+*.m4a binary
+*.png binary
+*.dex binary
