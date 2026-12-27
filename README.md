@@ -3,9 +3,9 @@
 <h1 align="center">Iron Man 3: House Party Edition</h1>
 
 <p align="center"><b>Game updated by Tom Joe James</b><br>
-A big fan update of the 2013 Android game: a real House Party Protocol, suit changes in mid-air,<br>Tony and JARVIS talking, a new battle mode and a new Stark-style interface.</p>
+A big fan update of the 2013 Android game: a real House Party Protocol, suit changes in mid-air,<br>Tony and JARVIS talking, three new modes, a 12-song jukebox and a new Stark-style interface.</p>
 
-<p align="center"><a href="../../releases/latest"><b>Download the game (APK)</b></a> · <a href="#install">Install</a> · <a href="#what-is-new">What is new</a> · <a href="#build-it">Build it</a></p>
+<p align="center"><a href="../../releases/latest"><b>Download the game (APK)</b></a> · <a href="#install">Install</a> · <a href="#what-is-new">What is new</a> · <a href="#three-new-modes">Modes</a> · <a href="#songs">Songs</a></p>
 
 ---
 
@@ -39,17 +39,42 @@ Pick any suit you own while you fly. Tony calls it, it launches from the hangar,
 ### Tony and JARVIS
 More than 100 conversations with captions, spoken by ElevenLabs stock voices. They react to what is happening: a suit arriving, low health, a boss, a lost armor, a victory. A conversation with Tony is never heard twice while the app is open.
 
-### Battle mode
-Less travelling, more fighting. Waves that get harder, with a boss every third wave. The original game is still there as **Classic**, and **Free Play** has obstacles but no enemies.
+### Three new modes
+Tap **MODE** on the home page to switch between them.
+
+| Mode | What you get |
+|---|---|
+| **Battle** | Less travelling, more fighting. Waves that get harder, a boss every third wave, and the House Party Protocol. The home page remembers your best wave. |
+| **Classic** | The endless flight of the original game, now as a world tour through six places. |
+| **Free Play** | No enemies, only obstacles. Just fly. |
 
 <p align="center"><img src="media/boss.jpg" width="49%" alt="A boss fight"> <img src="media/home.jpg" width="49%" alt="The home screen with the mode switch"></p>
+
+### Songs
+Twelve songs play during flights. Every flight opens with one of the first four, then the others follow in random order and blend into each other. The pause menu has a jukebox with skip and repeat, and the music gets quieter when Tony or JARVIS speaks.
+
+| Song | By | From |
+|---|---|---|
+| **Opens a flight** | | |
+| Back In Black | AC/DC | Iron Man |
+| Shoot to Thrill | AC/DC | Iron Man 2 |
+| Can You Dig It | Brian Tyler | Iron Man 3 |
+| Driving With The Top Down | Ramin Djawadi | Iron Man |
+| **Plays after that** | | |
+| Iron Man 3 Theme | Brian Tyler | Iron Man 3 |
+| Attack on 10880 Malibu Point | Brian Tyler | Iron Man 3 |
+| Battle Finale | Brian Tyler | Iron Man 3 |
+| New Beginnings | Brian Tyler | Iron Man 3 |
+| Stark | Brian Tyler | Iron Man 3 |
+| Stark Goes Green | Alan Silvestri | The Avengers |
+| Tony Suits The Hell Up | Henry Jackman | Captain America: Civil War |
+| Cap's Promise | Henry Jackman | Captain America: Civil War |
 
 ### And also
 - **Both hands:** the left half of the screen fires the left hand, the right half the right hand, with lasers you can drag with two fingers.
 - **One world tour:** Santa Monica, Nevada, Yellowstone, New York, China and Space in one flight, with gradual changes from one place to the next.
 - **Speed control** with + and −: fly up to 2.5 times as fast.
 - **A new interface** in one Stark HUD style, English only, without share buttons and pop-ups.
-- **Jukebox:** your own songs in flight, with skip and repeat in the pause menu.
 - **Cleaner picture:** smooth edges, glowing reactors, eyes and repulsors, clouds and speed blur. In big fights the picture gets a little softer before the frame rate drops.
 - **Paint your own suits:** templates and a guide are in [suit-templates](suit-templates/).
 - **Everything is a switch.** Every feature can be turned off in EXTRAS. Cheats such as Invincible are there too, but off by default.
@@ -69,24 +94,6 @@ A different build of the game (signed by somebody else) has to be uninstalled fi
 1. On the home page tap **MODE** until it says **BATTLE**, then **PLAY**.
 2. In flight, tap the House Party button at the bottom right, left of the suit button.
 3. Tap an armor's card on the left to change into it. Tap the button again to send them home.
-
-## Build it
-
-The scripts change the original game code directly, so they need the base APK, which is not in this repository.
-
-| Part | Files |
-|---|---|
-| New game code (C, compiled into free space of the original library) | [`companion.c`](mod-src/companion.c) suit exchange, [`party.c`](mod-src/party.c) House Party, [`battle.c`](mod-src/battle.c) waves |
-| Patches to the original code | [`patch_lib.py`](mod-src/patch_lib.py) |
-| Interface, captions, music (Java) | [`ModMenu.java`](mod-src/ModMenu.java), [`GameButtons.java`](mod-src/GameButtons.java), [`HouseParty.java`](mod-src/HouseParty.java), [`Voices.java`](mod-src/Voices.java), … |
-| Everything they say | [`dialogue.txt`](mod-src/dialogue.txt) |
-| Pictures, shaders, maps, sounds | the `make_*.py` scripts |
-
-```bash
-cd mod-src && PYTHON=python3 ./build.sh
-```
-
-It needs the Android SDK, the NDK's clang, Java and Python with `pyelftools`. The signing key is not here either. [What you can edit](What%20you%20can%20edit.md) lists what can be changed and added.
 
 ## Good to know
 
